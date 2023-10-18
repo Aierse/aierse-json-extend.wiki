@@ -12,7 +12,7 @@ const json = {
 
 // JSON makes URL parameter
 // Be careful, It doesn't include ?
-const param = JSONExtend.urlParameter(json, [null, undefined, ""]);
+const param = JSONExtend.urlParameter(json);
 /* id=test&password=test&phone=010-1234-5678 */
 
 ```
